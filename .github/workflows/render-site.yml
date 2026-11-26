@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths-ignore:
       - "docs/**"
+  # Run from main to rebuild and retry a failed Pages deployment.
   workflow_dispatch:
 
 permissions:
